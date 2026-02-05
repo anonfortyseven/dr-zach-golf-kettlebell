@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Zach | Kettlebell Training for Golfers</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-dr">Dr.</span> <span class="logo-zach">Zach</span>
+            </a>
+            <div class="nav-links">
+                <a href="#why">Why Kettlebells</a>
+                <a href="#exercises">Exercises</a>
+                <a href="#programs">Programs</a>
+                <a href="#about">About</a>
+            </div>
+            <a href="#start" class="nav-cta">Start Training</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <p class="hero-tag">Kettlebell Training for Golfers</p>
+            <h1 class="hero-title">Add 20+ Yards<br>to Your Drive</h1>
+            <p class="hero-subtitle">Science-backed kettlebell exercises designed specifically for golfers. Build rotational power, stability, and the strength that translates directly to your swing.</p>
+            <div class="hero-cta">
+                <a href="#exercises" class="btn btn-primary">Explore Exercises</a>
+                <a href="#programs" class="btn btn-secondary">View Programs</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">12</span>
+                    <span class="stat-label">Core Exercises</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">4</span>
+                    <span class="stat-label">Week Programs</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">20+</span>
+                    <span class="stat-label">Yards Gained</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="hero-kettlebell.png" alt="Kettlebell on golf course" id="heroImg">
+        </div>
+    </section>
+
+    <!-- Why Kettlebells Section -->
+    <section class="why" id="why">
+        <div class="section-container">
+            <div class="section-header">
+                <p class="section-tag">The Science</p>
+                <h2 class="section-title">Why Kettlebells<br>Transform Your Golf Game</h2>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">⚡</div>
+                    <h3>Rotational Power</h3>
+                    <p>Kettlebell swings and rotational movements build explosive hip rotation — the #1 power source in your golf swing.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🎯</div>
+                    <h3>Core Stability</h3>
+                    <p>Off-center kettlebell loading forces your core to stabilize through every movement, creating a more consistent swing path.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🔄</div>
+                    <h3>Hip Mobility</h3>
+                    <p>Dynamic kettlebell exercises unlock hip mobility that lets you rotate fully without compensation patterns.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">💪</div>
+                    <h3>Grip Strength</h3>
+                    <p>Every kettlebell exercise challenges your grip, building the forearm strength for confident club control.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🏋️</div>
+                    <h3>Posterior Chain</h3>
+                    <p>Swings and deadlifts build glutes, hamstrings, and back — the muscles that generate effortless power.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">⏱️</div>
+                    <h3>Time Efficient</h3>
+                    <p>Full-body workouts in 20-30 minutes. No gym required. Just one kettlebell and the will to improve.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Exercises Section -->
+    <section class="exercises" id="exercises">
+        <div class="section-container">
+            <div class="section-header">
+                <p class="section-tag">Exercise Library</p>
+                <h2 class="section-title">Golf-Specific<br>Kettlebell Movements</h2>
+                <p class="section-subtitle">Click any exercise to see detailed instructions and watch how it improves your swing.</p>
+            </div>
+            
+            <div class="exercise-filters">
+                <button class="filter-btn active" data-filter="all">All Exercises</button>
+                <button class="filter-btn" data-filter="power">Power</button>
+                <button class="filter-btn" data-filter="stability">Stability</button>
+                <button class="filter-btn" data-filter="mobility">Mobility</button>
+            </div>
+
+            <div class="exercise-grid">
+                <!-- Exercise 1: Kettlebell Swing -->
+                <div class="exercise-card" data-category="power" onclick="openExercise('swing')">
+                    <div class="exercise-image">
+                        <img src="exercise-swing.png" alt="Kettlebell Swing">
+                        <div class="exercise-overlay">
+                            <span class="play-icon">▶</span>
+                        </div>
+                    </div>
+                    <div class="exercise-info">
+                        <span class="exercise-category">Power</span>
+                        <h3>Kettlebell Swing</h3>
+                        <p>The foundational movement. Builds explosive hip drive that translates directly to swing speed.</p>
+                    </div>
+                </div>
+
+                <!-- Exercise 2: Goblet Squat -->
+                <div class="exercise-card" data-category="power" onclick="openExercise('goblet')">
+                    <div class="exercise-image">
+                        <img src="exercise-goblet.png" alt="Goblet Squat">
+                        <div class="exercise-overlay">
+                            <span class="play-icon">▶</span>
+                        </div>
+                    </div>
+                    <div class="exercise-info">
+                        <span class="exercise-category">Power</span>
+                        <h3>Goblet Squat</h3>
+                        <p>Builds leg drive and teaches proper hip hinge — essential for maintaining posture through impact.</p>
+                    </div>
+                </div>
+
+                <!-- Exercise 3: Turkish Get-Up -->
+                <div class="exercise-card" data-category="stability" onclick="openExercise('getup')">
+                    <div class="exercise-image">
+                        <img src="exercise-getup.png" alt="Turkish Get-Up">
+                        <div class="exercise-overlay">
+                            <span class="play-icon">▶</span>
+                        </div>
+                    </div>
+                    <div class="exercise-info">
+                        <span class="exercise-category">Stability</span>
+                        <h3>Turkish Get-Up</h3>
+                        <p>The ultimate full-body stability exercise. Builds shoulder health and rotational control.</p>
+                    </div>
+                </div>
+
+                <!-- Exercise 4: Rotational Press -->
+                <div class="exercise-card" data-category="power" onclick="openExercise('rotpress')">
+                    <div class="exercise-image">
+                        <img src="exercise-rotpress.png" alt="Rotational Press">
+                        <div class="exercise-overlay">
+                            <span class="play-icon">▶</span>
+                        </div>
+                    </div>
+                    <div class="exercise-info">
+                        <span class="exercise-category">Power</span>
+                        <h3>Rotational Press</h3>
+                        <p>Mimics the golf swing pattern. Develops coordinated rotation with upper body power.</p>
+                    </div>
+                </div>
+
+                <!-- Exercise 5: Single-Leg Deadlift -->
+                <div class="exercise-card" data-category="stability" onclick="openExercise('sldl')">
+                    <div class="exercise-image">
+                        <img src="exercise-sldl.png" alt="Single-Leg Deadlift">
+                        <div class="exercise-overlay">
+                            <span class="play-icon">▶</span>
+                        </div>
+                    </div>
+                    <div class="exercise-info">
+                        <span class="exercise-category">Stability</span>
+                        <h3>Single-Leg Deadlift</h3>
+                        <p>Builds balance and hamstring strength. Essential for maintaining posture through the backswing.</p>
+                    </div>
+                </div>
+
+                <!-- Exercise 6: Windmill -->
+                <div class="exercise-card" data-category="mobility" onclick="openExercise('windmill')">
+                    <div class="exercise-image">
+                        <img src="exercise-windmill.png" alt="Windmill">
+                        <div class="exercise-overlay">
+                            <span class="play-icon">▶</span>
+                        </div>
+                    </div>
+                    <div class="exercise-info">
+                        <span class="exercise-category">Mobility</span>
+                        <h3>Windmill</h3>
+                        <p>Opens hips and thoracic spine. Creates the separation needed for a powerful coil.</p>
+                    </div>
+                </div>
+
+                <!-- Exercise 7: Halo -->
+                <div class="exercise-card" data-category="mobility" onclick="openExercise('halo')">
+                    <div class="exercise-image">
+                        <img src="exercise-halo.png" alt="Halo">
+                        <div class="exercise-overlay">
+                            <span class="play-icon">▶</span>
+                        </div>
+                    </div>
+                    <div class="exercise-info">
+                        <span class="exercise-category">Mobility</span>
+                        <h3>Halo</h3>
+                        <p>Shoulder mobility and warm-up essential. Prepares the upper body for rotational movement.</p>
+                    </div>
+                </div>
+
+                <!-- Exercise 8: Clean & Press -->
+                <div class="exercise-card" data-category="power" onclick="openExercise('cleanpress')">
+                    <div class="exercise-image">
+                        <img src="exercise-cleanpress.png" alt="Clean & Press">
+                        <div class="exercise-overlay">
+                            <span class="play-icon">▶</span>
+                        </div>
+                    </div>
+                    <div class="exercise-info">
+                        <span class="exercise-category">Power</span>
+                        <h3>Clean & Press</h3>
+                        <p>Full-body power development. Teaches hip-to-shoulder energy transfer.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section class="programs" id="programs">
+        <div class="section-container">
+            <div class="section-header">
+                <p class="section-tag">Training Programs</p>
+                <h2 class="section-title">Structured Programs<br>for Every Golfer</h2>
+            </div>
+            
+            <div class="programs-grid">
+                <div class="program-card">
+                    <div class="program-badge">Beginner</div>
+                    <h3>Foundation</h3>
+                    <p class="program-duration">4 Weeks • 3x/Week • 20 min</p>
+                    <p class="program-desc">Master the fundamentals. Learn proper kettlebell technique while building baseline strength and mobility for golf.</p>
+                    <ul class="program-features">
+                        <li>Swing technique progression</li>
+                        <li>Core stability foundations</li>
+                        <li>Hip mobility work</li>
+                        <li>Video form guides</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline">Start Foundation</a>
+                </div>
+
+                <div class="program-card featured">
+                    <div class="program-badge">Most Popular</div>
+                    <h3>Power Drive</h3>
+                    <p class="program-duration">6 Weeks • 4x/Week • 30 min</p>
+                    <p class="program-desc">Add serious yards to your drive. Progressive overload program focused on rotational power and hip speed.</p>
+                    <ul class="program-features">
+                        <li>Explosive power development</li>
+                        <li>Rotational strength work</li>
+                        <li>Speed-focused training</li>
+                        <li>Weekly progressions</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary">Start Power Drive</a>
+                </div>
+
+                <div class="program-card">
+                    <div class="program-badge">Advanced</div>
+                    <h3>Tour Ready</h3>
+                    <p class="program-duration">8 Weeks • 5x/Week • 40 min</p>
+                    <p class="program-desc">Elite-level conditioning. Comprehensive program for serious golfers who want every competitive advantage.</p>
+                    <ul class="program-features">
+                        <li>Advanced movement patterns</li>
+                        <li>Peak performance periodization</li>
+                        <li>Recovery protocols</li>
+                        <li>Competition prep</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline">Start Tour Ready</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="section-container">
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="section-tag">About</p>
+                    <h2 class="section-title">Meet Dr. Zach</h2>
+                    <p>Dr. Zach combines his background in sports medicine with a passion for golf to create training programs that actually translate to the course.</p>
+                    <p>After years of watching golfers struggle with generic fitness programs that didn't improve their game, he developed this kettlebell-based approach specifically for the unique demands of the golf swing.</p>
+                    <p>The result? Golfers who move better, hit farther, and play pain-free for years longer.</p>
+                    <div class="credentials">
+                        <div class="credential">
+                            <span class="credential-icon">🎓</span>
+                            <span>Doctor of Physical Therapy</span>
+                        </div>
+                        <div class="credential">
+                            <span class="credential-icon">⛳</span>
+                            <span>TPI Certified</span>
+                        </div>
+                        <div class="credential">
+                            <span class="credential-icon">🏋️</span>
+                            <span>StrongFirst Kettlebell Instructor</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="quote-card">
+                        <p class="quote">"The golf swing is a rotational power movement. Train it like one."</p>
+                        <p class="quote-author">— Dr. Zach</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta" id="start">
+        <div class="section-container">
+            <h2>Ready to Transform Your Game?</h2>
+            <p>Start with the free Foundation program and feel the difference in your next round.</p>
+            <a href="#" class="btn btn-primary btn-large">Get Started Free</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <span class="logo-dr">Dr.</span> <span class="logo-zach">Zach</span>
+                <p>Kettlebell training designed for golfers.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#why">Why Kettlebells</a>
+                <a href="#exercises">Exercises</a>
+                <a href="#programs">Programs</a>
+                <a href="#about">About</a>
+            </div>
+            <p class="footer-copy">© 2026 Dr. Zach Golf Training. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Exercise Modal -->
+    <div class="modal" id="exerciseModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">×</button>
+            <div class="modal-body" id="modalBody">
+                <!-- Dynamic content -->
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
